@@ -509,68 +509,6 @@
     }
 
 
-    /* Youth City photo story */
-    .youth-city-story {
-      margin-top: 42px; padding: 30px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.42);
-    }
-    .youth-city-heading {
-      display: flex; align-items: end; justify-content: space-between;
-      gap: 24px; margin-bottom: 25px;
-    }
-    .youth-city-heading h3 {
-      margin: 0; font-family: var(--serif);
-      font-size: clamp(27px, 3vw, 36px); line-height: 1.2;
-    }
-    .youth-city-heading p {
-      max-width: 440px; margin: 0;
-      color: var(--muted); font-size: 14px;
-    }
-    .youth-gallery {
-      display: grid; grid-template-columns: 1.15fr 0.85fr;
-      gap: 18px; align-items: stretch;
-    }
-    .youth-photo {
-      min-width: 0; margin: 0; overflow: hidden;
-      border: 1px solid var(--line); background: var(--white);
-    }
-    .youth-photo img {
-      width: 100%; height: 100%; min-height: 250px;
-      max-height: 390px; object-fit: cover;
-      transition: transform 350ms ease;
-    }
-    .youth-photo:hover img { transform: scale(1.035); }
-    .youth-photo figcaption {
-      padding: 16px 17px 18px; color: var(--muted);
-      font-size: 14px; line-height: 1.7;
-    }
-    .youth-photo figcaption strong {
-      display: block; margin-bottom: 5px; color: var(--ink);
-      font-family: var(--serif); font-size: 20px; font-weight: 400;
-    }
-    .youth-photo-wide {
-      grid-column: 1 / -1;
-      display: grid; grid-template-columns: 1fr 0.8fr;
-      align-items: stretch;
-    }
-    .youth-photo-wide img { height: 300px; max-height: none; }
-    .youth-photo-wide figcaption {
-      display: flex; flex-direction: column; justify-content: center;
-      padding: 25px;
-    }
-    .youth-github {
-      display: inline-flex; align-items: center; gap: 12px;
-      margin-top: 24px; padding: 12px 17px;
-      border: 1px solid var(--ink); color: var(--ink);
-      font-size: 14px; font-weight: 600; text-decoration: none;
-      transition: background 180ms ease, color 180ms ease, transform 180ms ease;
-    }
-    .youth-github:hover {
-      transform: translateY(-2px); background: var(--ink); color: var(--paper);
-    }
-    .youth-github span { font-size: 18px; }
-
     /* Skills */
 
     .skills-layout {
@@ -974,19 +912,6 @@
       }
 
 
-      .youth-city-story { margin-top: 30px; padding: 18px; }
-      .youth-city-heading {
-        align-items: start; flex-direction: column; gap: 9px;
-      }
-      .youth-gallery { grid-template-columns: 1fr; }
-      .youth-photo-wide {
-        grid-column: auto; grid-template-columns: 1fr;
-      }
-      .youth-photo img, .youth-photo-wide img {
-        height: auto; min-height: 0; max-height: 420px;
-        aspect-ratio: 4 / 3;
-      }
-
       .hero {
         grid-template-columns: 1fr;
         gap: 44px;
@@ -1242,14 +1167,6 @@
             to a result that can be understood and used.
           </p>
 
-          <p>
-            Outside analytical work, I co-run a handmade crochet business,
-            @fluffy.bh, where I work across content, marketing, product
-            development, and operations. That experience gives me another
-            perspective on customers, practical decisions, and the realities
-            of running a business.
-          </p>
-
           <div class="about-note">
             <span class="about-note-mark" aria-hidden="true">∴</span>
             <p>
@@ -1270,54 +1187,24 @@
           </div>
 
           <p class="section-intro">
-            Running a small business has given me a practical perspective
-            on customers, product decisions, marketing, and operations.
+            Practical training in data science, predictive modelling, and
+            developing analytical solutions through hands-on projects.
           </p>
         </div>
 
         <article class="experience-row">
           <div class="experience-meta">
-            <span class="mono">2023 — PRESENT</span>
-            <span>Entrepreneurship</span>
-          </div>
-
-          <div class="experience-content">
-            <h3>Co-founder · @fluffy.bh</h3>
-            <p>
-              Co-run a handmade crochet business with a focus on amigurumi,
-              plush creations, and customised products. My responsibilities
-              span content creation, marketing, product development,
-              customer engagement, and operations.
-            </p>
-            <p>
-              The experience has involved developing products, preparing for
-              markets, and working through practical fulfilment and shipping
-              challenges.
-            </p>
-
-            <div class="experience-focus" aria-label="Areas of responsibility">
-              <span>Content & marketing</span>
-              <span>Product development</span>
-              <span>Customer engagement</span>
-              <span>Operations</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="experience-row">
-          <div class="experience-meta">
-            <span class="mono">IN PROGRESS</span>
+            <span class="mono">SEP — NOV 2026</span>
             <span>Professional training</span>
           </div>
 
           <div class="experience-content">
             <h3>Data Science Bootcamp · General Assembly</h3>
             <p>
-              Currently completing an intensive, hands-on data science
-              bootcamp, developing practical skills in Python, data
-              analysis, data visualisation, and machine learning.
-              Applying these skills through exercises and project-based
-              work focused on turning data into meaningful insights.
+              Completed a 12-week intensive, hands-on data science bootcamp,
+              applying Python, data analysis, data visualisation, and machine
+              learning through practical projects and presentations.
+              Developed an end-to-end AI application as a final capstone.
             </p>
 
             <div class="experience-focus" aria-label="Areas of training">
@@ -1329,58 +1216,7 @@
           </div>
         </article>
 
-        <div class="youth-city-story" aria-labelledby="youth-city-title">
-          <div class="youth-city-heading">
-            <div>
-              <p class="eyebrow">A market experience · August 2026</p>
-              <h3 id="youth-city-title">Youth City 2030</h3>
-            </div>
-            <p>
-              Representing @fluffy.bh at the Youth City market — sharing
-              handmade crochet pieces, meeting visitors, and introducing
-              the story behind the small business.
-            </p>
-          </div>
 
-          <div class="youth-gallery">
-            <figure class="youth-photo youth-photo-wide">
-              <img src="images/youth-city-media-interview.jpg"
-                   alt="Sara speaking with a Bahrain News Agency reporter at the fluffy.bh booth">
-              <figcaption>
-                <strong>Featured by Bahrain News Agency</strong>
-                A media interview at the market, sharing the story of
-                @fluffy.bh and the handmade crochet work behind the brand.
-              </figcaption>
-            </figure>
-
-            <figure class="youth-photo">
-              <img src="images/youth-city-fluffy-booth.jpg"
-                   alt="The fluffy.bh market booth displaying handmade crochet plushies">
-              <figcaption>
-                <strong>The fluffy.bh booth</strong>
-                A closer look at the market display, featuring handmade
-                crochet plushies and small creations arranged for visitors
-                to browse.
-              </figcaption>
-            </figure>
-
-            <figure class="youth-photo">
-              <img src="images/youth-city-guest-visit.jpg"
-                   alt="Ahmed A. Seyadi - Credimax CEO- visiting the booth during Youth City 2030">
-              <figcaption>
-                <strong>A guest visit</strong>
-                Welcoming a visitor to the booth and introducing the
-                handmade collection during the Youth City market.
-              </figcaption>
-            </figure>
-          </div>
-
-          <a class="youth-github"
-             href="https://github.com/saradhaif/saradhaif.github.io/tree/main"
-             target="_blank" rel="noopener noreferrer">
-            Browse the GitHub project folder <span aria-hidden="true">↗</span>
-          </a>
-        </div>
       </div>
     </section>
 
@@ -1459,6 +1295,44 @@
         </div>
 
         <div class="projects-list">
+          <article class="project">
+            <div class="project-aside">
+              <span class="project-type">General Assembly capstone · Applied AI</span>
+              <h3>AI-Powered Social Media Engagement Prediction &amp; Content Generation</h3>
+              <p class="project-summary">
+                A multimodal AI application designed to support social media
+                content planning and creative decision-making.
+              </p>
+            </div>
+            <div class="project-details">
+              <div class="project-visual model-visual" aria-hidden="true">
+                <div>
+                  <div class="visual-label">Multimodal modelling workflow</div>
+                  <div class="model-flow">
+                    <span>Images + captions</span><b>→</b>
+                    <span>Feature extraction</span><b>→</b>
+                    <span>Engagement estimates</span>
+                  </div>
+                </div>
+              </div>
+              <p>
+                Developed machine-learning models to estimate Instagram likes
+                and comments using visual features and caption embeddings.
+                The project involved data collection, preprocessing, feature
+                extraction, model training and evaluation.
+              </p>
+              <p>
+                Integrated predictive modelling and AI-assisted content
+                generation into an interactive Streamlit application,
+                exploring how data-driven tools can support creative workflows.
+              </p>
+              <span class="tool-label">Tools &amp; methods</span>
+              <div class="tool-list">
+                Python · TensorFlow · Image features · Text embeddings · Regression · Streamlit · Generative AI
+              </div>
+            </div>
+          </article>
+
           <article class="project">
             <div class="project-aside">
               <span class="project-type">Computer vision · Regression</span>
